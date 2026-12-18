@@ -7,7 +7,7 @@ with t_sal as (
     dense_rank() over(partition by d.name
     order by e.salary desc) as Ranking
     from Employee e 
-    join Department d
+    left join Department d
     on e.departmentId=d.id
 )
 
