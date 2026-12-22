@@ -7,7 +7,8 @@ FROM Users u
 LEFT JOIN Orders o 
     ON u.user_id = o.buyer_id 
     AND o.order_date BETWEEN '2019-01-01' AND '2019-12-31'
-GROUP BY u.user_id;
+    GROUP BY u.user_id;
+
 
 
 
